@@ -1,0 +1,8 @@
+@use 'colors';
+
+/* Use the variables */
+body {
+  background-color: colors.$bgcolor;
+  color: colors.$textcolor;
+  font-size: colors.$fontsize;
+}                  
